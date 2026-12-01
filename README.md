@@ -41,7 +41,9 @@ I am an M.Sc. Computer Science student and graduate assistant at Lead City Unive
 - 🎓 Finishing my M.Sc. Computer Science (December 2026), with a thesis on explainable AI for phishing URL detection
 - 🛡️ Growing into security assurance: API security testing, OWASP-driven checks, and verifying that systems behave as intended
 - 🧬 Building a fairness-testing framework for AI recruitment systems (bias checks as automated test assertions in CI/CD), headed toward a journal paper
-- 🧪 QA engineer on Vettika AI Recruiter and a healthcare booking platform: API test suites, functional and accessibility testing, bug tracking
+- 🧪 QA engineer on live products: Vettika AI Recruiter (release testing, voice AI) and a healthcare booking platform
+- 🔐 Security retest of ADS Coding Academy: found a high-severity rate-limit bypass (1 of 15 password guesses blocked) with a live proof of concept
+- 🏅 HNG14 QA Finalist: 8 stages of functional, API, automation, accessibility, security and performance testing
 - 💬 Ask me about API testing, phishing detection, fairness testing, or that one time Git Bash ruined my presentation
 
 </td>
@@ -62,6 +64,7 @@ I am an M.Sc. Computer Science student and graduate assistant at Lead City Unive
 | [regression-diff-triage-agent](https://github.com/LovableLynx/regression-diff-triage-agent) | CLI tool that diagnoses why API regression tests broke, classifying failures by root cause: schema change, auth, endpoint down, rate limiting, flaky or logic bug |
 | [opportunity-radar](https://github.com/LovableLynx/opportunity-radar) | 🏆 4th place, She Code Africa × Apify BuildHER Hackathon. Matches African students to real scholarship and admission opportunities, and checks each listing for scam red flags using evidence |
 | [zedu-api-automation](https://github.com/LovableLynx/zedu-api-automation) | Automated backend API test suite in Python and Pytest |
+| [Lynx_Portfolio](https://github.com/LovableLynx/Lynx_Portfolio) | My QA portfolio: [lynx-portfolio-lime.vercel.app](https://lynx-portfolio-lime.vercel.app), with my HNG14 journey stage by stage, products tested and artifacts |
 | [kaneloop-ai](https://github.com/LovableLynx/kaneloop-ai) | Describe a feature, generate it, and have a real browser verify it, with failures auto-healed |
 
 <br/>
